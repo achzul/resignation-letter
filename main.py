@@ -4,7 +4,7 @@ Resignation Letter".
 Running it writes the entry's single resignation line to
 /output/entry.txt, the file the competition's gate scorer reads. The
 line is a one-sentence resignation from the point of view of an
-overworked cron job, and at 114 characters it sits comfortably inside
+overworked cron job, and at 115 characters it sits comfortably inside
 the competition's 140-character cap.
 
 Only the Python 3 standard library is used.
